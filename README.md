@@ -42,7 +42,6 @@ Je conçois et je livre des **applications web et mobiles qui tournent en produc
 | **Outil décisionnel PMUC** | Analyse de **plus d'un million de transactions par mois** pour la Direction Générale : tableaux de bord par produit, opérateur et période. | React · PostgreSQL · SQL |
 | **[iziloto.cm](https://iziloto.cm)** | Front-end d'une plateforme de jeux pensé pour un téléphone moyen et une connexion qui coupe. | React |
 | **Touristique Express** | App mobile de réservation de voyages (Android, iOS) et son API : paiement Mobile Money, espace agence, admin. **Près de 1 900 tests**, dont des tests de concurrence contre la double réservation d'un siège. | React Native · Expo · Laravel · PostgreSQL |
-| **Dyce** · jeu B2B | Trois API partenaires sécurisées par signature HMAC, portefeuille synchronisé, back-office et documentation intégrateurs. | Laravel · PHP · React · MySQL |
 
 ---
 

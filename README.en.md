@@ -43,7 +43,6 @@ I design and ship **web and mobile apps that run in production**, with real user
 | **PMUC decision tool** | Analysis of **over one million transactions per month** for the General Management: dashboards by product, operator and period. | React · PostgreSQL · SQL |
 | **[iziloto.cm](https://iziloto.cm)** | Front-end of a gaming platform designed for an average phone and an unreliable connection. | React |
 | **Touristique Express** | Travel booking mobile app (Android, iOS) and its API: Mobile Money payment, agency space, admin. **Nearly 1,900 tests**, including concurrency tests against double-booking a seat. | React Native · Expo · Laravel · PostgreSQL |
-| **Dyce** · B2B gaming | Three partner APIs secured with HMAC signatures, synced wallet, admin back-office and integrator docs. | Laravel · PHP · React · MySQL |
 
 ---
 
